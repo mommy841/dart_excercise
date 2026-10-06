@@ -1,0 +1,6 @@
+Customer: Timothy John Cabrera
+Items Purchased: 4 units at ₱85.5 each
+Subtotal: ₱342
+Discount Applied: ₱42
+Final Total: ₱300 (300 pesos and 0.00 cents)
+Qualifies for Free Gift (Orders ₱300+): true
